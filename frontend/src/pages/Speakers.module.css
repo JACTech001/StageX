@@ -1,0 +1,79 @@
+.speakersPage {
+  width: 100%;
+  padding: 40px 0 80px;
+}
+
+.speakers {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Header */
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.sectionHeader h3 {
+  font-size: 28px;
+  font-weight: 800;
+   color: #dde0ec;
+}
+
+.viewAll {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2b4bee;
+  cursor: pointer;
+}
+
+/* Grid */
+.speakerGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* Card */
+.speakerCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.speakerImage {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
+  background-color: #e5e7eb;
+  object-fit: cover;
+  object-position: center;
+}
+
+.speakerCard h4 {
+  font-size: 20px;
+  font-weight: 700;
+   color: White;
+  text-align: center;
+}
+
+.speakerCard p {
+  font-size: 16px;
+   color: #2b4bee;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .speakerGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .speakerGrid {
+    grid-template-columns: 1fr;
+  }
+}

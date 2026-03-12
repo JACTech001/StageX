@@ -1,0 +1,275 @@
+/* ==========================================================================
+   1. LAYOUT & CONTAINERS
+   ========================================================================== */
+.pageWrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0; 
+  transition: margin-left 0.3s ease;
+}
+
+@media (min-width: 1025px) {
+  .mainContent {
+    margin-left: 260px; /* Sidebar Space */
+  }
+}
+
+.page {
+  padding: 32px 24px;
+  width: 100%;
+  box-sizing: border-box;
+  background: #f8fafc;
+  flex: 1;
+}
+
+/* ==========================================================================
+   2. HEADER & METRICS
+   ========================================================================== */
+.header {
+  max-width: 1200px;
+  margin: 0 auto 24px;
+}
+
+.header h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 6px;
+  color: #0f172a;
+}
+
+.subText {
+  color: #475569;
+  font-size: 14px;
+}
+
+.metrics {
+  max-width: 1200px;
+  margin: 0 auto 32px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.metricCard {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 18px 16px;
+  box-shadow: 0 10px 18px rgba(15, 23, 42, 0.05);
+}
+
+.metricCard p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.metricCard h3 {
+  margin: 8px 0 0;
+  font-size: 26px;
+  font-weight: 900;
+  color: #e11b1b;
+}
+
+/* ==========================================================================
+   3. ADMIN SECTIONS & FORMS
+   ========================================================================== */
+.adminSection {
+  max-width: 1200px;
+  margin: 0 auto 28px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 22px 18px;
+  box-shadow: 0 10px 18px rgba(15, 23, 42, 0.05);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 14px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.formGroup, .formGroupFull {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.formGroupFull {
+  grid-column: span 2;
+}
+
+.formGroup input, .formGroupFull input, .formGroupFull textarea, .formGroupFull select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+.primaryBtn {
+  background: rgb(231, 11, 11);
+  color: #ffffff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+/* ==========================================================================
+   4. TABLE (Desktop)
+   ========================================================================== */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+  white-space: nowrap;
+  color: black;
+}
+
+.table th {
+  background: #f1f5f9;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.viewBtn {
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #0f172a;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   5. MOBILE RESPONSIVE FIXES (REPAIRED VERSION)
+   ========================================================================== */
+@media (max-width: 768px) {
+  .page {
+    padding: 16px 10px;
+  }
+
+  .formGrid, .metrics {
+    grid-template-columns: 1fr !important;
+  }
+
+  .formGroupFull {
+    grid-column: span 1 !important;
+  }
+
+  /* Table to Mobile Card Shape Transformation */
+  .table, 
+  .table thead, 
+  .table tbody, 
+  .table th, 
+  .table td, 
+  .tab tr {
+    
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .table thead {
+    display: none; /* Hide standard headers */
+  }
+
+  .table tr {
+    margin-bottom: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 12px;
+    background: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  }
+
+  .table td {
+    text-align: left;
+    position: relative;
+    padding: 12px 8px 12px 40% !important; /* Fixed: labels on left, content on right */
+    white-space: normal;
+    border-bottom: 1px solid #f1f5f9;
+    display: block; /* Changed to block to prevent flex squishing */
+    min-height: 44px;
+    color: #0f172a;
+    font-weight: 500;
+  }
+
+  /* The Labels (The "Name", "Genre", etc. text) */
+  .table td::before {
+    content: ""; /* Fallback */
+    position: absolute;
+    left: 10px;
+    top: 12px;
+    width: 35%;
+    text-align: left;
+    font-weight: 800;
+    color: #64748b;
+    font-size: 11px;
+    text-transform: uppercase;
+  }
+
+  /* Action Button Row Fix */
+  .table td:last-child {
+    border-bottom: none;
+    
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  /* Label Assignments - Match these to your columns */
+  #musicians-table td:nth-of-type(1):before { content: "Name"; }
+  #musicians-table td:nth-of-type(2):before { content: "Genre"; }
+  #musicians-table td:nth-of-type(3):before { content: "Bio"; }
+  #musicians-table td:nth-of-type(4):before { content: "Actions"; }
+
+  #experiences-table td:nth-of-type(1):before { content: "Icon"; }
+  #experiences-table td:nth-of-type(2):before { content: "Title"; }
+  #experiences-table td:nth-of-type(3):before { content: "Desc"; }
+  #experiences-table td:nth-of-type(4):before { content: "Actions"; }
+
+  #agendas-table td:nth-of-type(1):before { content: "Title"; }
+  #agendas-table td:nth-of-type(2):before { content: "Event"; }
+  #agendas-table td:nth-of-type(3):before { content: "Time"; }
+  #agendas-table td:nth-of-type(4):before { content: "Speaker"; }
+  #agendas-table td:nth-of-type(5):before { content: "Actions"; }
+
+  /* Ensure images in cards fit */
+  .table td img {
+    max-width: 60px;
+    height: auto;
+    margin-left: auto;
+  }
+}

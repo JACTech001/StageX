@@ -1,0 +1,54 @@
+.page {
+  padding: 2rem;
+  min-height: 100vh;
+  background: #f9fafb;
+  
+}
+.page h2 {
+  color:black;
+  font-size: 2rem;
+}
+
+.eventsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+.eventCard {
+  height: 280px;
+  border-radius: 18px;
+  background-size: cover;
+  background-position: center;
+  text-decoration: none;
+  color: white;
+  display: flex;
+  align-items: flex-end;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.eventCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.35);
+}
+
+.cardContent {
+  padding: 24px;
+}
+
+.cardContent h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.cardContent p {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.cardContent span {
+  font-size: 14px;
+  opacity: 0.8;
+  color: red;
+}
+

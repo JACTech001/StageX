@@ -1,0 +1,249 @@
+/* ================= NAVBAR ================= */
+.navbar {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #e7e9f3;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  font-family: "Inter", sans-serif;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ================= LOGO ================= */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 78px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* ================= LINKS ================= */
+.links {
+  display: flex;
+  gap: 26px;
+  align-items: center;
+}
+
+.links a {
+  text-decoration: none;
+  color: #0d101b;
+  font-size: 14px;
+  font-weight: 700;
+  transition: color 0.25s ease;
+}
+
+.links a:hover {
+  color: #e70b0b;
+}
+
+/* ================= ACTIONS ================= */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+/* ================= BUTTONS ================= */
+.primaryBtn {
+  background-color: #e70b0b;
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1.3rem;
+  font-size: 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.primaryBtn:hover {
+  opacity: 0.9;
+}
+
+.outlineBtn {
+  background-color: transparent;
+  border: 2px solid #e70b0b;
+  color: #e70b0b;
+  padding: 0.55rem 1.2rem;
+  font-size: 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.outlineBtn:hover {
+  background-color: rgba(231, 11, 11, 0.08);
+}
+
+.signInBtn {
+  background-color: #2b4bee;
+  color: #ffffff;
+  text-decoration: none;
+  border: none;
+  padding: 0.55rem 1.2rem;
+  font-size: 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.25s ease;
+}
+
+.signInBtn:hover {
+  opacity: 0.9;
+}
+
+/* ================= CLERK USER BUTTON ================= */
+:global(.cl-userButtonTrigger) {
+  transform: scale(1.05);
+  transition: transform 0.2s ease;
+}
+
+:global(.cl-userButtonTrigger):hover {
+  transform: scale(1.1);
+}
+
+:global(.cl-avatarBox) {
+  width: 36px;
+  height: 36px;
+}
+
+/* ================= MOBILE MENU BUTTON ================= */
+.menuBtn {
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #0d101b;
+}
+
+/* ================= MOBILE MENU ================= */
+.mobileMenu {
+  display: none;
+  flex-direction: column;
+  padding: 16px 20px;
+  gap: 14px;
+  background-color: white;
+  border-top: 1px solid #e7e9f3;
+}
+
+.mobileMenu a {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0d101b;
+  text-decoration: none;
+}
+
+.mobileMenu a:hover {
+  color: #e70b0b;
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+
+  .logo img {
+    height: 68px;
+  }
+
+  .links {
+    gap: 18px;
+  }
+
+  .primaryBtn,
+  .outlineBtn,
+  .signInBtn {
+    padding: 0.5rem 1rem;
+    font-size: 12px;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  .container {
+    padding: 10px 14px;
+  }
+
+  /* shrink logo */
+  .logo img {
+    height: 54px;
+  }
+
+  /* hide desktop nav links */
+  .links {
+    display: none;
+  }
+
+  /* smaller action spacing */
+  .actions {
+    gap: 0.4rem;
+  }
+
+  /* smaller buttons */
+  .primaryBtn,
+  .outlineBtn,
+  .signInBtn {
+    padding: 0.45rem 0.8rem;
+    font-size: 12px;
+    border-radius: 6px;
+  }
+
+  /* smaller clerk avatar */
+  :global(.cl-avatarBox) {
+    width: 30px;
+    height: 30px;
+  }
+
+  /* show hamburger */
+  .menuBtn {
+    display: block;
+    font-size: 22px;
+  }
+
+  /* mobile dropdown */
+  .mobileMenu {
+    display: flex;
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .mobileMenu a {
+    font-size: 14px;
+  }
+}
+
+/* ================= SMALL PHONES ================= */
+@media (max-width: 480px) {
+
+  .logo img {
+    height: 46px;
+  }
+
+  .primaryBtn,
+  .outlineBtn,
+  .signInBtn {
+    padding: 0.4rem 0.65rem;
+    font-size: 11px;
+  }
+
+  :global(.cl-avatarBox) {
+    width: 26px;
+    height: 26px;
+  }
+}

@@ -1,0 +1,264 @@
+.home {
+  width: 100%;
+  overflow-x: hidden;
+  
+}
+
+/* ================= HERO ================= */
+.heroWrapper {
+  max-width: 1500px;
+  margin: 32px auto 0;
+  padding: 0 24px;
+}
+
+.hero {
+  position: relative;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  border-radius: 18px;
+  padding: 96px 72px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.heroDate {
+  font-size: 14px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #fca5a5;
+}
+
+.heroTitle {
+  font-size: 54px;
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 18px 0;
+}
+
+.heroSubtitle {
+  font-size: 16px;
+  color: #e5e7eb;
+  max-width: 540px;
+  margin-bottom: 36px;
+  line-height: 1.6;
+}
+
+.heroButtons {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+/* Buttons */
+.primaryBtn {
+  background-color: rgb(231, 11, 11);
+  color: #ffffff;
+  border: none;
+  padding: 14px 30px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.primaryBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(231, 11, 11, 0.35);
+}
+
+.outlineBtn {
+  background-color: transparent;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  padding: 14px 30px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.outlineBtn:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* ================= FEATURED EVENT ================= */
+.featuredEvent {
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 24px;
+}
+
+.featuredEvent h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #2b4bee;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.eventCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #ffffff;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.eventCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.eventImage {
+  width: 200px;
+  height: 140px;
+  background-size: cover;
+  background-position: center;
+  flex-shrink: 0;
+}
+
+.eventInfo {
+  padding: 16px 24px;
+  flex-grow: 1;
+}
+
+.eventInfo h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+   color: #2b4bee;
+}
+
+.eventInfo p {
+  font-size: 16px;
+  margin-bottom: 4px;
+   color: #2b4bee;
+}
+
+.eventInfo span {
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.eventAction {
+  padding: 16px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fbbf24;
+}
+
+/* ================= EXPERIENCE ================= */
+.experience {
+  max-width: 1200px;
+  margin: 96px auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 72px;
+}
+
+.sectionTag {
+  font-size: 13px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: White;
+  font-weight: 600;
+}
+
+.experienceLeft h2 {
+  font-size: 40px;
+  margin: 14px 0 18px;
+  color: #2b4bee;
+}
+
+.experienceLeft p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: white;
+  max-width: 520px;
+}
+
+.experienceRight {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.experienceRight h4 {
+   color: #928a75;
+   margin-top: 50px;
+}
+.experienceRight p {
+   color: #2b4bee;
+}
+
+.featureCard {
+  border-radius: 16px;
+  padding: 36px;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.featureCard::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.18), rgba(0,0,0,0.5));
+  z-index: 0;
+}
+
+.featureCard > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ================= CTA ================= */
+.cta {
+  max-width: 1200px;
+  margin: 0 auto 96px;
+  padding: 0 24px;
+  border-radius: 20px;
+  padding: 96px 72px;
+  color: #ffffff;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Headings and buttons remain same as before */
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .hero {
+    padding: 72px 36px;
+  }
+
+  .heroTitle {
+    font-size: 42px;
+  }
+
+  .featuredEvent {
+    grid-template-columns: 1fr;
+  }
+
+  .experience {
+    grid-template-columns: 1fr;
+  }
+
+  .experienceRight {
+    grid-template-columns: 1fr;
+  }
+}

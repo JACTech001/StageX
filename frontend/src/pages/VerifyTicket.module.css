@@ -1,0 +1,60 @@
+.page {
+  padding: 28px;
+  max-width: 700px;
+}
+.page h2 {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+.sub {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.searchBox {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.searchBox input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5f5;
+}
+
+.searchBox button {
+  padding: 12px 18px;
+  border: none;
+  background: #e11b1b;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.status {
+  margin: 14px 0;
+  font-weight: 600;
+}
+
+.ticketCard {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  color: #0f172a;
+}
+
+.confirmBtn {
+  margin-top: 16px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
